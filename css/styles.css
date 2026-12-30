@@ -377,3 +377,114 @@ body {
     }
 
 }
+
+
+/* ==========================
+   TODAY'S TASKS
+========================== */
+
+.tasks-card {
+    min-height: 280px;
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.card-heading h2 {
+    color: blanchedalmond;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+.task-date {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.task-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    background: var(--white);
+    color: var(--text-dark);
+    font-family: inherit;
+}
+
+.task-form input:focus {
+    border-color: var(--gold);
+}
+
+.task-form button {
+    width: 42px;
+    border: none;
+    border-radius: 8px;
+    background: var(--burgundy);
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+    color: blanchedalmond;
+}
+
+.task-item input[type="checkbox"] {
+    accent-color: var(--burgundy);
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.task-item span {
+    flex: 1;
+    font-size: 14px;
+}
+
+.task-item.completed span {
+    text-decoration: line-through;
+    color: var(--muted);
+}
+
+.delete-task {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.delete-task:hover {
+    color: var(--burgundy);
+}
+
+.task-summary {
+    margin-top: 15px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+

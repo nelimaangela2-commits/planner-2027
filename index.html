@@ -210,5 +210,37 @@
 
     </main>
 
+
+<div class="dashboard-card tasks-card">
+
+    <div class="card-heading">
+        <h2>Today's Tasks</h2>
+        <span class="task-date" id="taskDate"></span>
+    </div>
+
+    <!-- Form for adding new tasks -->
+    <form id="taskForm" class="task-form">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Add a task..."
+            required
+        >
+
+        <button type="submit">+</button>
+
+    </form>
+
+    <!-- Tasks will appear here -->
+    <ul id="taskList" class="task-list"></ul>
+
+    <p id="taskSummary" class="task-summary">
+        No tasks added yet.
+    </p>
+
+</div>
+
+
 </body>
 </html>
